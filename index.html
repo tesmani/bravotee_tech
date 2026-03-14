@@ -1,0 +1,986 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bravotee</title>
+
+<link rel="icon" type="image/png" href="image/logo - Copy.png">
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+<script>
+  (function(){
+    emailjs.init('Xp4lGarYgOUQOiit5'); // replace with your EmailJS public key
+  })();
+</script>
+</head>
+<style>
+    .logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo img {
+  height: 40px;          /* adjust based on navbar height */
+  width: auto;           /* keeps aspect ratio */
+  display: block;        /* removes inline spacing issues */
+  object-fit: contain;   /* prevents distortion */
+}
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+</style>
+<body>
+
+<header class="header">
+  <div class="container nav">
+<div class="logo">
+  <img src="image/logo.png" alt="Bravotee Logo">
+</div>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="menu-toggle" id="menuToggle">
+      ☰
+    </div>
+  </div>
+</header>
+
+<section class="hero" id="home">
+  <div class="container hero-content">
+    <div class="hero-text">
+      <h3>Hi, I'm Fakayode Teslim, also known as Bravotee</h3>
+      <h1>Full Stack Developer & Graphic Designer</h1>
+
+      <p id="changing-text"></p>
+
+      <div class="hero-buttons">
+        <a href="#contact" class="btn primary">Hire Me</a>
+        <a href="#projects" class="btn outline">View My Work</a>
+      </div>
+    </div>
+  </div>
+</section>
+<span id="changing-text"></span>
+
+<script>
+const texts = [
+  "I build web applications, and website that solve real problems.",
+  "Graphic Design for modern businesses."
+];
+
+const textElement = document.getElementById("changing-text");
+let index = 0;
+
+// Set up initial styles
+textElement.style.transition = "opacity 0.5s ease";
+textElement.style.opacity = 1;
+textElement.textContent = texts[index];
+
+function changeText() {
+  // Fade out
+  textElement.style.opacity = 0;
+
+  setTimeout(() => {
+    // Change text
+    index = (index + 1) % texts.length;
+    textElement.textContent = texts[index];
+
+    // Fade in
+    textElement.style.opacity = 1;
+  }, 500); // must match the fade-out duration
+}
+
+// Change text every 2.5 seconds
+setInterval(changeText, 2500);
+</script>
+
+<section class="about" id="about">
+  <div class="container about-wrapper">
+
+    <div class="about-image">
+
+      <div class="profile-frame">
+        <img src="image/bravotee.png" class="active">
+        <img src="image/ai .jpeg">
+      </div>
+
+    </div>
+    <div class="about-text">
+      <h2>BRAVOTEE</h2>
+
+      <p>
+        I'm a full stack developer and graphic designer with experience building modern 
+        web applications and visually engaging designs. I specialize in frontend and backend 
+        development, performance optimization, scalable systems, and creative branding solutions.
+      </p>
+
+      <div class="social-buttons">
+
+        <a href="https://www.upwork.com/freelancers/~01864bb8856c2e364b" target="_blank" class="btn social upwork">Upwork</a>
+
+        <a href="https://www.fiverr.com/s/m5L5QGN" target="_blank" class="btn social fiverr">Fiverr</a>
+
+        <a href="https://www.instagram.com/bravotee_tech/" target="_blank" class="btn social instagram">Instagram</a>
+
+        <a href="https://www.facebook.com/BRAVOTEEDPROGRAMMER/about/?id=100074895761283&sk=about" target="_blank" class="btn social facebook">Facebook</a>
+
+        <a href="https://l.instagram.com/?u=http%3A%2F%2Fwww.tiktok.com%2F%40teslim_fakayode%3Ffbclid%3DPAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQMMjU2MjgxMDQwNTU4AAGnUuPnEf20Hcc9MsQI7fda6ZuIVe7lxn6JCytI8fzExmUl6u8saANFX0IYIow_aem_SafG9f0warqAp2ge5yVp-g&e=AT7e8HyUXS4iKpnMh_Im8aAhaJWWf4ZxbhVbs1PuSpfj4BmhWPrfEj8I2t58Repgha9V4qC1NQkGhCNhi0Y2QP0ky503NLjxhTVPIAmdjA" target="_blank" class="btn social tiktok">TikTok</a>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>
+<section class="tech-stack" id="tech">
+  <div class="container">
+    
+    <h2>Tech Stack</h2>
+    <p class="tech-intro">
+      Technologies and tools I use to design, build, and scale modern digital products.
+    </p>
+
+    <div class="tech-grid">
+
+      <div class="tech-card">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg">
+        <span>HTML5</span>
+      </div>
+
+      <div class="tech-card">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg">
+        <span>CSS3</span>
+      </div>
+
+      <div class="tech-card">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg">
+        <span>JavaScript</span>
+      </div>
+
+      <div class="tech-card">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg">
+        <span>React</span>
+      </div>
+
+      <div class="tech-card">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg">
+        <span>Node.js</span>
+      </div>
+
+      <div class="tech-card">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg">
+        <span>PHP</span>
+      </div>
+
+      <div class="tech-card">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg">
+        <span>MySQL</span>
+      </div>
+
+      <div class="tech-card">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg">
+        <span>MongoDB</span>
+      </div>
+
+      <div class="tech-card">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg">
+        <span>Docker</span>
+      </div>
+
+<div class="tech-card">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg">
+  <span>VS Code</span>
+</div>
+
+<div class="tech-card">
+  <img src="https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/shopify-icon.png">
+  <span>Shopify</span>
+</div>
+
+<div class="tech-card">
+  <img src="data:image/png;base64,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">
+  <span>Tailwind</span>
+</div>
+
+<div class="tech-card">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg">
+  <span>Figma</span>
+</div>
+      <div class="tech-card">
+  <img src="image/pp.jpg" alt="PowerPoint">
+  <span>PowerPoint</span>
+</div>
+
+      <div class="tech-card">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-plain.svg">
+        <span>Photoshop</span>
+      </div>
+
+      <div class="tech-card">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/illustrator/illustrator-plain.svg">
+        <span>Illustrator</span>
+      </div>
+<div class="tech-card">
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1ySgOzvSiLp3fwHD2g9OudESCrXKpDlgURw&s" alt="CorelDRAW">
+  <span>Corel Draw</span>
+</div>
+    </div>
+
+  </div>
+</section>
+<style>
+  .profile-frame{
+  position:relative;
+  width:220px;
+  height:220px;
+  border-radius:50%;
+  overflow:hidden;
+}
+
+.profile-frame img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  position:absolute;
+  opacity:0;
+  transition:opacity 1s ease;
+}
+
+.profile-frame img.active{
+  opacity:1;
+}
+
+/* verified badge */
+
+.verified-badge{
+  position:absolute;
+  bottom:10px;
+  right:10px;
+  background:#1da1f2;
+  color:#fff;
+  font-size:14px;
+  padding:6px 8px;
+  border-radius:50%;
+  font-weight:bold;
+}
+
+/* social buttons */
+
+.social-buttons{
+  margin-top:25px;
+  display:flex;
+  flex-wrap:wrap;
+  gap:12px;
+}
+
+.social{
+  padding:8px 14px;
+  font-size:14px;
+  border-radius:6px;
+  text-decoration:none;
+  color:#fff;
+}
+
+/* platform colors */
+
+.upwork{ background:#14a800; }
+.fiverr{ background:#1dbf73; }
+.instagram{ background:#e4405f; }
+.facebook{ background:#1877f2; }
+.tiktok{ background:#000; }
+</style>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+
+  const images = document.querySelectorAll(".about-image img");
+
+  if(images.length === 0) return;
+
+  let index = 0;
+
+  setInterval(() => {
+    images[index].classList.remove("active");
+
+    index = (index + 1) % images.length;
+
+    images[index].classList.add("active");
+
+  }, 5000);
+
+});
+</script>
+
+<section class="skills">
+  <div class="container">
+    <h2>My Skills</h2>
+
+    <div class="skill-grid">
+
+      <div class="card">
+        <i class="fa-solid fa-code"></i>
+        <h3>Frontend</h3>
+        <p>React, JavaScript, HTML, CSS</p>
+      </div>
+
+      <div class="card">
+        <i class="fa-solid fa-server"></i>
+        <h3>Backend</h3>
+        <p>Node.js, Express, PHP</p>
+      </div>
+
+      <div class="card">
+        <i class="fa-solid fa-database"></i>
+        <h3>Database</h3>
+        <p>MongoDB, MySQL</p>
+      </div>
+
+      <div class="card">
+        <i class="fa-solid fa-cloud"></i>
+        <h3>DevOps</h3>
+        <p>Docker, AWS</p>
+      </div>
+
+      <div class="card">
+        <i class="fa-solid fa-palette"></i>
+        <h3>Graphic Design</h3>
+        <p>Adobe Photoshop, Illustrator, PowerPoint</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<style>
+  .card i{
+  font-size:40px;
+  color:#2e6ef7;
+  margin-bottom:15px;
+}
+
+.card{
+  text-align:center;
+  padding:30px;
+  background:#f3f0f0;
+  border-radius:10px;
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-8px);
+}
+</style>
+
+<section class="projects" id="projects">
+  <div class="container">
+    <h2>Latest Projects</h2>
+
+    <div class="project-grid">
+
+      <div class="project-card">
+        <img src="image/work.jpeg" alt="Project One">
+        <h3>Restaurant Website</h3>
+        <button class="btn primary small view-project"
+          data-image="image/work.jpeg"
+          data-link="https://restaurant-phi-wine.vercel.app/">
+          View Project
+        </button>
+      </div>
+
+      <div class="project-card">
+        <img src="image/work 1.jpeg" alt="Project Two">
+        <h3>Tools website for synerbyteteam</h3>
+        <button class="btn primary small view-project"
+          data-image="image/work 1.jpeg"
+          data-link="https://tools.synerbyteteam.com/">
+          View Project
+        </button>
+      </div>
+
+      <div class="project-card">
+        <img src="image/work 33.jpeg" alt="Project Three">
+        <h3>Web page develop for sarkin-motors</h3>
+        <button class="btn primary small view-project"
+          data-image="image/work 33.jpeg"
+          data-link="https://sarkin-motors.vercel.app/">
+          View Project
+        </button>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- POPUP MODAL -->
+<div class="project-modal" id="projectModal">
+
+  <div class="modal-content">
+
+    <span class="close-modal">&times;</span>
+
+    <img id="modalImage" src="" alt="Project Preview">
+
+    <a id="visitProject"
+       href="#"
+       target="_blank"
+       class="btn primary">
+       Visit Website
+    </a>
+
+  </div>
+
+</div>
+
+<section class="projects" id="projects"> <div class="container"> 
+  <h2>Latest Projects</h2> <div class="project-grid"> 
+    <div class="project-card"> <img src="image/mintuay logo.png" alt=""> 
+      <h3>Logo Design for Mintuay</h3> 
+       </div> 
+      <div class="project-card"> <img src="image/minimalist logo design (2).png" alt=""> 
+        <h3>Branding Design for Surrounding Deer</h3>
+         </div> 
+        <div class="project-card"> <img src="image/minimalist logo exotic 4.png" alt=""> 
+          <h3>minimalist branding logo design for YEG EXOTIC</h3>  </div> 
+        </div> </div> </section>
+
+<style>
+  /* PROJECT GRID */
+
+.project-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:30px;
+}
+
+.project-card{
+  background:#fff;
+  border-radius:10px;
+  overflow:hidden;
+  box-shadow:0 10px 25px rgba(0,0,0,0.08);
+  padding-bottom:20px;
+  text-align:center;
+}
+
+/* EQUAL IMAGE SIZE */
+
+.project-card img{
+  width:100%;
+  height:220px;
+  object-fit:cover;
+  object-position:top;
+}
+
+/* TEXT */
+
+.project-card h3{
+  margin:15px 0 10px;
+}
+
+.project-card p{
+  padding:0 15px;
+  font-size:14px;
+  margin-bottom:15px;
+}
+
+/* MODAL */
+
+.project-modal{
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  background:rgba(0,0,0,0.8);
+  display:none;
+  align-items:center;
+  justify-content:center;
+  z-index:9999;
+}
+
+.modal-content{
+  position:relative;
+  background:#fff;
+  padding:20px;
+  border-radius:10px;
+  max-width:700px;
+  width:90%;
+  text-align:center;
+}
+
+.modal-content img{
+  width:100%;
+  max-height:500px;
+  object-fit:contain;
+  margin-bottom:20px;
+}
+
+/* CLOSE BUTTON */
+
+.close-modal{
+  position:absolute;
+  top:10px;
+  right:15px;
+  font-size:28px;
+  cursor:pointer;
+}
+</style>
+
+<section class="services" id="services">
+  <div class="container">
+    <h2>My Services</h2>
+
+    <div class="service-slider">
+      <div class="service-grid">
+
+        <div class="card">
+          <i class="fa-solid fa-laptop-code"></i>
+          <h3>Web Development</h3>
+          <p>End-to-end responsive web applications.</p>
+        </div>
+
+        <div class="card">
+          <i class="fa-solid fa-pen-ruler"></i>
+          <h3>Web Design</h3>
+          <p>Modern and responsive web designs.</p>
+        </div>
+
+        <div class="card">
+          <i class="fa-solid fa-cart-shopping"></i>
+          <h3>Ecommerce Web Development</h3>
+          <p>Full-stack development for online stores.</p>
+        </div>
+
+        <div class="card">
+          <i class="fa-solid fa-plug"></i>
+          <h3>API Integration</h3>
+          <p>Reliable third-party integrations and backend systems.</p>
+        </div>
+
+        <div class="card">
+          <i class="fa-solid fa-palette"></i>
+          <h3>Graphic Design</h3>
+          <p>Visually engaging designs for web and print.</p>
+        </div>
+
+        <!-- Repeat the same cards for infinite loop effect -->
+        <div class="card">
+          <i class="fa-solid fa-laptop-code"></i>
+          <h3>Web Development</h3>
+          <p>End-to-end responsive web applications.</p>
+        </div>
+        <div class="card">
+          <i class="fa-solid fa-pen-ruler"></i>
+          <h3>Web Design</h3>
+          <p>Modern and responsive web designs.</p>
+        </div>
+        <div class="card">
+          <i class="fa-solid fa-cart-shopping"></i>
+          <h3>Ecommerce Web Development</h3>
+          <p>Full-stack development for online stores.</p>
+        </div>
+        <div class="card">
+          <i class="fa-solid fa-plug"></i>
+          <h3>API Integration</h3>
+          <p>Reliable third-party integrations and backend systems.</p>
+        </div>
+        <div class="card">
+          <i class="fa-solid fa-palette"></i>
+          <h3>Graphic Design</h3>
+          <p>Visually engaging designs for web and print.</p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+ .service-slider{
+  overflow:hidden;
+  width:100%;
+  position:relative;
+}
+
+.service-grid{
+  display:flex;
+  gap:20px;
+  animation:scroll 30s linear infinite;
+}
+
+@keyframes scroll{
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); } /* half because we repeated the cards */
+}
+
+.service-grid .card i{
+  font-size:38px;
+  color:#2e6ef7;
+  margin-bottom:15px;
+  display:block;
+}
+
+.service-grid .card{
+  flex:0 0 220px; /* fixed width so cards don’t shrink */
+  text-align:center;
+  padding:30px;
+  background:#faf8f8;
+  border-radius:10px;
+  transition:0.3s ease;
+}
+
+.service-grid .card:hover{
+  transform:translateY(-8px);
+  box-shadow:0 10px 25px rgba(0,0,0,0.3);
+}
+</style>
+
+<section class="reviews" id="reviews">
+
+  <div class="container">
+
+    <h2 class="section-title">Client Reviews</h2>
+    <p class="section-subtitle">What clients say about working with Bravotee</p>
+
+    <div class="reviews-grid">
+
+      <div class="review-card">
+
+        <div class="review-stars">
+          ★★★★★
+        </div>
+
+        <p class="review-text">
+          Bravotee did an excellent job designing and Developing our TEAM website. 
+          The design is modern, fast and very professional. Highly recommended.
+        </p>
+
+        <div class="review-client">
+          <img src="image/client.jpg" alt="">
+          <div>
+            <h4>Azeez Fadilulah</h4>
+            <span>Business Owner</span>
+          </div>
+        </div>
+
+      </div>
+
+
+      <div class="review-card">
+
+        <div class="review-stars">
+          ★★★★★
+        </div>
+
+        <p class="review-text">
+          Amazing graphic design work. The logo and branding Bravotee created 
+          for my business exceeded expectations.
+        </p>
+
+        <div class="review-client">
+          <img src="image/logo mintuay.jpg" alt="">
+          <div>
+            <h4>Mintuay</h4>
+            <span>Startup Founder</span>
+          </div>
+        </div>
+
+      </div>
+
+
+      <div class="review-card">
+
+        <div class="review-stars">
+          ★★★★★
+        </div>
+
+        <p class="review-text">
+          Professional full stack developer. Communication was great and the 
+          project was delivered perfectly on time.
+        </p>
+
+        <div class="review-client">
+          <img src="image/Screenshot 2026-03-14 011932.jpg" alt="">
+          <div>
+            <h4>Hagit Hashimshony</h4>
+            <span>Ecommerce Owner</span>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section class="faq" id="faq">
+  <div class="container">
+    <h2>Frequently Asked Questions</h2>
+    <p class="faq-intro">
+      Answers to common questions about my services in web development, graphic design, and bug fixing.
+    </p>
+
+    <div class="faq-wrapper">
+
+      <div class="faq-item">
+        <button class="faq-question">
+          What types of websites can you design and develop?
+          <span class="arrow">&#9656;</span>
+        </button>
+        <div class="faq-answer">
+          I create modern, responsive websites for businesses, startups, e-commerce stores, portfolios, and blogs. Every project is tailored to your brand and goals, ensuring both performance and aesthetics.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          Do you handle graphic design projects as well?
+          <span class="arrow">&#9656;</span>
+        </button>
+        <div class="faq-answer">
+          Absolutely! I design logos, branding materials, social media graphics, and marketing visuals. Each design is crafted to communicate your brand clearly and effectively.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          Can you fix bugs or optimize existing websites?
+          <span class="arrow">&#9656;</span>
+        </button>
+        <div class="faq-answer">
+          Yes! I specialize in bug fixing, performance optimization, and updating websites. I make sure your site is stable, fast, and secure for both desktop and mobile users.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          How long does it take to complete a project?
+          <span class="arrow">&#9656;</span>
+        </button>
+        <div class="faq-answer">
+          Project timelines depend on complexity. Simple websites or graphics may take a few days, while full-stack web applications can take a few weeks. I provide a clear schedule after discussing your requirements.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          How do you handle revisions and client feedback?
+          <span class="arrow">&#9656;</span>
+        </button>
+        <div class="faq-answer">
+          Communication is key. I provide drafts and mockups, gather your feedback, and make revisions until you’re satisfied. Your vision guides the project from start to finish.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          Can you integrate third-party tools or APIs?
+          <span class="arrow">&#9656;</span>
+        </button>
+        <div class="faq-answer">
+          Yes! I can integrate payment gateways, social media feeds, analytics, CRMs, and other APIs to enhance functionality and streamline workflows.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          Why should I hire you for my project?
+          <span class="arrow">&#9656;</span>
+        </button>
+        <div class="faq-answer">
+          I combine expertise in web development and graphic design to deliver polished, professional results. I focus on performance, aesthetics, and client satisfaction to ensure your project succeeds.
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact-section">
+  <div class="contact-container">
+
+    <div class="contact-form">
+      <h2>Contact Me</h2>
+
+      <form id="contactForm">
+        <div class="form-row">
+          <input type="text" name="from_name" placeholder="Your Name" required />
+          <input type="email" name="from_email" placeholder="Email" required />
+        </div>
+
+        <textarea name="message" placeholder="Message" required></textarea>
+
+        <button type="submit" class="btn primary">Send Message</button>
+      </form>
+    </div>
+
+    <div class="contact-info">
+      <h3>Email:</h3>
+      <p>teslimfakayode7@email.com</p>
+
+      <h3>Phone:</h3>
+      <p>+234 816 245 6460</p>
+    </div>
+
+  </div>
+
+</section>
+
+<style>
+  /* Contact Section */
+.contact-section{
+  background:#0f2a4d;
+  padding:60px 20px;
+  color:#fff;
+}
+
+/* Container */
+.contact-container{
+  max-width:1000px;
+  margin:auto;
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
+  gap:60px;
+}
+
+/* Title */
+.contact-form h2{
+  margin-bottom:20px;
+  font-size:20px;
+}
+
+/* Form row (name + email) */
+.form-row{
+  display:flex;
+  gap:10px;
+  margin-bottom:10px;
+}
+
+/* Inputs */
+.contact-form input,
+.contact-form textarea{
+  width:100%;
+  padding:10px;
+  border:none;
+  border-radius:4px;
+  background:#e5e5e5;
+  font-size:14px;
+}
+
+/* Message box */
+.contact-form textarea{
+  height:80px;
+  resize:none;
+  margin-bottom:10px;
+}
+
+/* Button */
+.btn.primary{
+  background:#1c4ea3;
+  color:#fff;
+  border:none;
+  padding:10px 20px;
+  border-radius:4px;
+  cursor:pointer;
+}
+
+.btn.primary:hover{
+  background:#163d82;
+}
+
+/* Contact Info */
+.contact-info h3{
+  font-size:14px;
+  margin-bottom:5px;
+}
+
+.contact-info p{
+  font-size:13px;
+  margin-bottom:20px;
+}
+
+/* Responsive */
+@media (max-width:768px){
+
+  .contact-container{
+    flex-direction:column;
+    gap:30px;
+  }
+
+  .form-row{
+    flex-direction:column;
+  }
+
+}
+</style>
+
+<script>
+document.getElementById('contactForm').addEventListener('submit', function(e){
+  e.preventDefault(); // prevent page reload
+
+  emailjs.sendForm('service_3m6yv1q', 'template_waoyftg', this)
+  .then(() => {
+    alert('Message sent successfully!');
+    this.reset();
+  }, (error) => {
+    console.error(error);
+    alert('Oops! Something went wrong.');
+  });
+});
+</script>
+
+<footer class="footer">
+  <p>© 2026 Bravotee. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+
+  const hero = document.querySelector(".hero");
+  if (!hero) return;
+
+  const images = [
+    "./image/Presentation1/Slide1.PNG",
+    "./image/Presentation1/Slide2.PNG"
+  ];
+
+  let current = 0;
+
+  function changeBackground() {
+    hero.style.backgroundImage =
+      `linear-gradient(rgba(15,44,89,0.85), rgba(15,44,89,0.85)), url('${images[current]}')`;
+
+    current = (current + 1) % images.length;
+  }
+
+  changeBackground();
+  setInterval(changeBackground, 5000);
+
+});
+</script>
+
+<!-- WhatsApp Floating Chat -->
+<a href="https://wa.me/2348162456460" target="_blank" class="whatsapp-chat" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24">
+    <path fill="#fff" d="M12 0C5.37 0 0 5.373 0 12c0 2.123.556 4.097 1.524 5.828L0 24l6.347-1.557C8.152 23.47 10.048 24 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm.001 21.607c-1.93 0-3.72-.562-5.204-1.523l-.374-.223-3.77.923.999-3.673-.244-.382C2.445 15.732 1.911 13.893 1.911 12c0-5.593 4.543-10.136 10.136-10.136 5.592 0 10.136 4.543 10.136 10.136s-4.544 10.136-10.136 10.136z"/>
+    <path fill="#fff" d="M17.31 14.472c-.295-.147-1.744-.859-2.014-.957-.27-.099-.466-.147-.661.148-.197.295-.761.957-.93 1.155-.17.197-.339.221-.634.074-.295-.147-1.245-.457-2.37-1.46-.876-.78-1.466-1.742-1.638-2.038-.17-.295-.018-.454.129-.601.133-.132.295-.339.443-.509.148-.17.197-.295.296-.49.099-.197.05-.37-.025-.516-.074-.147-.661-1.59-.905-2.179-.237-.573-.478-.496-.66-.505l-.563-.01c-.197 0-.516.074-.787.37-.27.295-1.03 1.004-1.03 2.449 0 1.445 1.056 2.841 1.202 3.038.148.197 2.077 3.171 5.035 4.447.705.304 1.254.486 1.682.622.706.227 1.348.195 1.855.118.567-.085 1.744-.712 1.992-1.403.247-.691.247-1.285.173-1.403-.074-.118-.27-.197-.565-.345z"/>
+  </svg>
+</a>
+
+</body>
+</html>
